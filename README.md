@@ -1,6 +1,8 @@
 # MOTSELL Go SDK
 
-[Русский](#русский) · [API reference](https://api.motsell.com/api/external/v1/docs)
+[![Go Reference](https://pkg.go.dev/badge/github.com/motsell/partner-go-sdk.svg)](https://pkg.go.dev/github.com/motsell/partner-go-sdk)
+
+[Русский](#русский) · [Go package docs](https://pkg.go.dev/github.com/motsell/partner-go-sdk) · [API reference](https://api.motsell.com/api/external/v1/docs)
 
 Read your MOTSELL account's balance, VPS plans, order status and server inventory from Go. Use the client in a billing report or a deployment dashboard that needs to know when an order is fulfilled.
 
@@ -93,4 +95,4 @@ Contract: [MOTSELL API 1.0.0, OpenAPI 3.1.0](https://api.motsell.com/api/externa
 
 Все запросы идут по HTTPS на `api.motsell.com`, без перенаправлений и прокси из переменных окружения. Лимит времени запроса 15 секунд, лимит ответа 4 МиБ. Более короткий тайм-аут можно задать через `context.WithTimeout`. `HTTPStatusError` сообщает HTTP-код без содержимого ответа или ключа. Библиотека не пишет логи и не собирает телеметрию.
 
-Тесты `go test ./...` работают локально с синтетическими данными. Для них не нужны API-ключ или сервер. Полная спецификация доступна в [документации API](https://api.motsell.com/api/external/v1/docs).
+Тесты `go test ./...` работают локально с синтетическими данными. Для них не нужны API-ключ или сервер. Документация пакета Go размещена на [pkg.go.dev](https://pkg.go.dev/github.com/motsell/partner-go-sdk), а полная спецификация доступна в [документации API](https://api.motsell.com/api/external/v1/docs).
